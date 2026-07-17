@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0d0d0f"/><stop offset="1" stop-color="#3d3120"/></linearGradient></defs>
+<rect width="1200" height="900" fill="url(#g)"/>
+<circle cx="900" cy="180" r="240" fill="#d6aa52" opacity=".12"/>
+<circle cx="180" cy="760" r="300" fill="#ffffff" opacity=".04"/>
+<text x="80" y="680" fill="#f5f2ea" font-family="Arial" font-size="72" font-weight="700">PRECISIÓN</text>
+<text x="84" y="750" fill="#d6aa52" font-family="Arial" font-size="30">Demo visual</text>
+</svg>

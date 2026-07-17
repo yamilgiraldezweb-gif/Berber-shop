@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Barbería demo moderna con servicios, precios, horarios, galería y reservas por WhatsApp." />
+  <title>Imperio Barber Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="#inicio" class="logo" aria-label="Ir al inicio">
+      <span>IMPERIO</span>
+      <small>BARBER STUDIO</small>
+    </a>
+
+    <button class="menu-button" id="menuButton" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#servicios">Servicios</a>
+      <a href="#galeria">Galería</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cta" href="#reservar">Reservar</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">ESTILO · PRECISIÓN · PRESENCIA</p>
+        <h1>Tu mejor versión comienza con un buen corte.</h1>
+        <p class="hero-text">
+          Cortes modernos, barba definida y una experiencia diseñada para que salgas con más presencia.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#reservar">Reservar cita</a>
+          <a class="button secondary" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <p>Horario de hoy</p>
+        <strong>Lunes a sábado</strong>
+        <span>9:00 a. m. – 8:00 p. m.</span>
+      </div>
+    </section>
+
+    <section class="stats section">
+      <article>
+        <strong>5+</strong>
+        <span>Años de experiencia</span>
+      </article>
+      <article>
+        <strong>1,200+</strong>
+        <span>Clientes atendidos</span>
+      </article>
+      <article>
+        <strong>4.9</strong>
+        <span>Valoración promedio</span>
+      </article>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SERVICIOS</p>
+        <h2>Todo lo que necesitas para verte impecable.</h2>
+      </div>
+
+      <div class="cards">
+        <article class="service-card reveal">
+          <span class="service-number">01</span>
+          <h3>Corte clásico</h3>
+          <p>Asesoría, corte personalizado y acabado profesional.</p>
+          <strong>$12</strong>
+        </article>
+
+        <article class="service-card featured reveal">
+          <span class="badge">Más solicitado</span>
+          <span class="service-number">02</span>
+          <h3>Corte + barba</h3>
+          <p>Corte completo, perfilado, toalla caliente y acabado.</p>
+          <strong>$18</strong>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-number">03</span>
+          <h3>Barba premium</h3>
+          <p>Perfilado, hidratación y definición con productos premium.</p>
+          <strong>$10</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="galeria">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GALERÍA</p>
+        <h2>Resultados que hablan por nosotros.</h2>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item large reveal"><img src="assets/corte-1.svg" alt="Corte moderno de barbería"></div>
+        <div class="gallery-item reveal"><img src="assets/corte-2.svg" alt="Barba perfilada"></div>
+        <div class="gallery-item reveal"><img src="assets/corte-3.svg" alt="Corte degradado"></div>
+        <div class="gallery-item reveal"><img src="assets/corte-4.svg" alt="Ambiente de barbería"></div>
+        <div class="gallery-item reveal"><img src="assets/corte-5.svg" alt="Herramientas de barbería"></div>
+      </div>
+    </section>
+
+    <section class="section split" id="nosotros">
+      <div class="about-visual reveal">
+        <img src="assets/barbero.svg" alt="Barbero profesional trabajando">
+      </div>
+
+      <div class="about-content reveal">
+        <p class="eyebrow">SOBRE NOSOTROS</p>
+        <h2>No hacemos cortes rápidos. Creamos una imagen.</h2>
+        <p>
+          Imperio Barber Studio es una barbería demo creada para aprender cómo funciona una página web real para un negocio local.
+        </p>
+        <ul>
+          <li>Atención personalizada</li>
+          <li>Productos profesionales</li>
+          <li>Ambiente moderno y cómodo</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section reviews">
+      <div class="section-heading reveal">
+        <p class="eyebrow">OPINIONES</p>
+        <h2>Lo que dicen nuestros clientes.</h2>
+      </div>
+
+      <div class="cards">
+        <blockquote class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Excelente atención y el corte quedó exactamente como lo pedí.”</p>
+          <footer>— Carlos M.</footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“La mejor experiencia de barbería que he tenido. Muy profesionales.”</p>
+          <footer>— Andrés R.</footer>
+        </blockquote>
+
+        <blockquote class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Buen ambiente, puntualidad y resultados impecables.”</p>
+          <footer>— Luis A.</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section booking" id="reservar">
+      <div class="booking-copy reveal">
+        <p class="eyebrow">RESERVAS</p>
+        <h2>Agenda tu próxima cita.</h2>
+        <p>Completa los datos y te llevaremos directamente a WhatsApp con el mensaje preparado.</p>
+      </div>
+
+      <form class="booking-form reveal" id="bookingForm">
+        <label>
+          Nombre
+          <input type="text" id="name" placeholder="Tu nombre" required>
+        </label>
+
+        <label>
+          Servicio
+          <select id="service" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Corte clásico</option>
+            <option>Corte + barba</option>
+            <option>Barba premium</option>
+          </select>
+        </label>
+
+        <label>
+          Día preferido
+          <input type="date" id="date" required>
+        </label>
+
+        <button class="button primary full" type="submit">Reservar por WhatsApp</button>
+        <p class="form-note">Demo: reemplaza el número en <code>script.js</code>.</p>
+      </form>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-card reveal">
+        <p class="eyebrow">CONTACTO</p>
+        <h2>Visítanos.</h2>
+        <p><strong>Dirección:</strong> Avenida Central, Ciudad de Panamá</p>
+        <p><strong>WhatsApp:</strong> +507 6000-0000</p>
+        <p><strong>Instagram:</strong> @imperiobarberdemo</p>
+      </div>
+
+      <div class="map-placeholder reveal">
+        <span>Mapa del negocio</span>
+        <small>Aquí puedes insertar Google Maps</small>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/50760000000?text=Hola%2C%20quiero%20reservar%20una%20cita" target="_blank" rel="noopener" aria-label="Abrir WhatsApp">
+    WA
+  </a>
+
+  <footer class="footer">
+    <div>
+      <strong>IMPERIO BARBER STUDIO</strong>
+      <p>Página web demo para practicar desarrollo y publicación.</p>
+    </div>
+    <p>© <span id="year"></span> Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
